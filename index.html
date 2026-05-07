@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>復興高中AI資安學程-回憶記事錄</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="static/style.css" />
+        <script type="text/javascript" src="static/index.js"></script>
+    </head>
+    <body onload="onLoad();">
+        <div id="wrapper">
+            <div id="nav">
+                <div class="nav-entry clickable" onclick="switchPage('shop');"><strong>AI資安學程-回憶記事錄</strong></div>
+                <div class="nav-entry" id="balance-desc">餘額: $0</div>
+                <div class="nav-entry clickable" id="cart-desc" onclick="switchPage('cart');">購物車 (0)</div>
+            </div>
+            <div class="page" id="shop">
+                <h1>回憶清單</h1>
+                <div id="shop-content">
+                    載入中...
+                </div>
+            </div>
+            <div class="page" id="item-detail" hidden>
+                <div class="clickable" onclick="switchPage('shop');" style="color: #2c3e50; text-align: left; font-size: 30px; font-family: cursive; margin: 15px 25px; padding: 10px 0; font-weight: bold;">← 返回記事錄</div>
+                <div id="detail-content">
+                    <!-- 詳細內容將由 JS 填充 -->
+                </div>
+            </div>
+            <div class="page" id="cart" hidden>
+                <h1>我的收藏車</h1>
+                <div id="cart-content">
+                    載入中...
+                </div>
+                <div id="purchase-button">封存這些回憶 $0</div>
+            </div>
+            <div class="page" id="receipt" hidden>
+                <h1>回憶存根</h1>
+                <h3>感謝您參與「復興高中AI資安學程-回憶記事錄」！</h3>
+                <div id="receipt-content">
+                    載入中...
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
